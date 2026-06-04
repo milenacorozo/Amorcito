@@ -1,0 +1,133 @@
+<<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+    <title>Para mi amorcito</title>
+    <style>
+        body { 
+           font-family: 'Dancing Script', cursive;
+            text-align: center; 
+            background-color: #fff0f5; 
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .contenedor-principal {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            max-width: 500px;
+        }
+        /* Imágenes más grandes */
+        .sticker { width: 300px; margin: 20px 0; display: block; margin-left: auto; margin-right: auto; }
+        .hidden { display: none; }
+        button { 
+            padding: 15px 30px; 
+            margin: 10px; 
+            cursor: pointer; 
+            border: none; 
+            border-radius: 20px; 
+            background-color: #ff85a2; 
+            color: white; 
+            font-weight: bold; 
+            font-size: 18px; 
+            font-family: 'Comic Neue', cursive;
+        }
+        button:hover { background-color: #ff5c85; transform: scale(1.05); }
+        h1 { color: #d63384; font-size: 28px; }
+        p { font-size: 18px; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        <!-- Paso 1 -->
+        <div id="paso1">
+            <h1>¿Me amas, amor?</h1>
+            <button onclick="mostrar('paso2')">Sí</button>
+            <button onclick="alert('¡No te creo! Intenta de nuevo ❤️')">¿Estás seguro?</button>
+            <img src="https://i.pinimg.com/originals/16/45/85/1645855edeacd5d563a87c3092566ea9.gif" class="sticker">
+        </div>
+
+        <!-- Paso 2 -->
+        <div id="paso2" class="hidden">
+            <h1>¿Eres feliz compatiendo tú vida conmigo?</h1>
+            <button onclick="mostrar('paso3')">Sí, muchísimo</button>
+            <button onclick="alert('¡Piénsalo bien, mi vida!')">¿Segurísimo?</button>
+            <img src="https://i.pinimg.com/originals/1a/5b/5b/1a5b5b58da5f8dad79acba99304167c4.gif" class="sticker">
+        </div>
+
+        <!-- Paso 3 -->
+        <div id="paso3" class="hidden">
+            <h1>¿Realmente, realmente seguro?</h1>
+            <button onclick="mostrar('paso4')">Súper sí!</button>
+            <img src="https://i.pinimg.com/originals/95/ff/84/95ff843fad0b0c298f396ea52d74bc5c.gif" class="sticker">
+        </div>
+
+        <!-- Paso 4 -->
+        <div id="paso4" class="hidden">
+            <h1>¿Me quieres de verdad?</h1>
+            <button onclick="mostrar('paso5')">Claro que sí</button>
+            <img src="https://media.tenor.com/vJqSmN5znVcAAAAi/gatitos-kawaii-peachandgoma.gif" class="sticker">
+        </div>
+
+        <!-- Paso 5 -->
+        <div id="paso5" class="hidden">
+            <h1>¿Me amas más que a nada?</h1>
+            <button onclick="mostrar('paso6')">Muchísimo más</button>
+            <img src="https://media.tenor.com/dg7Th23TzFUAAAAj/cat_-vodk.gif" class="sticker">
+        </div>
+
+        <!-- Paso 6 -->
+        <div id="paso6" class="hidden">
+            <h1>¿Eres mi vida?</h1>
+            <button onclick="mostrar('paso7')">Soy tu vida</button>
+            <img src="https://c.tenor.com/5gdedXcVBgYAAAAj/pat-hug.gif" class="sticker">
+        </div>
+
+        <!-- Paso 7 -->
+        <div id="paso7" class="hidden">
+            <h1>¿Damos el paso final?</h1>
+            <button onclick="mostrar('paso8')">¡Sí!</button>
+            <img src="https://i.pinimg.com/originals/40/98/da/4098da3d32b68b5c29d375d08fd1a776.gif" class="sticker">
+        </div>
+
+        <!-- Paso 8 -->
+        <div id="paso8" class="hidden">
+            <h1>¿Estás listo para el beso?</h1>
+            <button onclick="mostrar('final')">¡Súper súper listo!</button>
+            <img src="https://i.pinimg.com/originals/44/e5/35/44e535f46edeab4b95b4ccd94e3f1ebf.gif" class="sticker">
+        </div>
+
+        <!-- Final -->
+       <!-- Final -->
+<div id="final" class="hidden">
+    <div style="background-color: #fffafa; padding: 20px; border-radius: 20px; border: 2px solid #ff85a2;">
+        <h1 style="color: #ff4757; font-size: 32px; margin-bottom: 10px;">¡TE AMO ❤️ EDWIN GUILLERMO!</h1>
+        <p style="font-size: 22px; color: #d63384; font-weight: bold; margin-bottom: 15px;">MI NEGRITO PRECIOSO!!!</p>
+        <p style="font-size: 18px; color: #555; line-height: 1.6; font-style: italic;">
+            Eres el único amor y hombre que necesito en mi vida ❤️ Te amo tanto mi vida hermosa. 
+            Perdóname si te hago sentir mal 💔😞. Mi precioso bebé, eres mi vida entera y solo espero 
+            hacerte feliz siempre y apoyarte mucho, mi amorcito. ❤️
+        </p>
+        <!-- Aseguramos que el GIF tenga la clase sticker para el tamaño grande -->
+        <img src="https://i.pinimg.com/originals/db/4e/d9/db4ed9ce59f02f30cc60b3fab6630c95.gif" class="sticker" style="margin-top: 15px;">
+    </div>
+</div>
+    </div>
+
+    <script>
+        function mostrar(id) {
+            for (let i = 1; i <= 8; i++) {
+                let el = document.getElementById('paso' + i);
+                if (el) el.classList.add('hidden');
+            }
+            document.getElementById('final').classList.add('hidden');
+            document.getElementById(id).classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
